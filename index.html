@@ -105,10 +105,10 @@ a{color:inherit;text-decoration:none}
 /* product */
 .product{display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:start;margin-top:24px}
 .product-media{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden}
-.product-photo{aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:linear-gradient(160deg,#f2faf5,#e6f2ea);color:var(--muted);font-size:14px}
+.product-photo{position:relative;aspect-ratio:1;overflow:hidden;background:#f2faf5}
 .packshot{width:76%;height:auto;max-width:320px}
 .packshot-note{font-size:14px;font-weight:700;color:var(--green-dark);background:#fff;border-radius:999px;padding:6px 14px;box-shadow:0 4px 12px rgba(20,60,40,.06)}
-.product-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.product-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .product-info h3{margin:0 0 6px;font-size:24px;font-weight:800}
 .product-sub{margin:0 0 14px;color:var(--green);font-weight:600;font-size:14px}
 .product-desc{margin:0 0 18px;color:var(--muted)}
