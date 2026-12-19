@@ -422,8 +422,8 @@ if (qtySelect) {
     const opt = document.createElement('option');
     opt.value = String(b.qty);
     opt.textContent = b.qty === 1
-      ? 'عبوة واحدة — ' + ar(b.price) + ' ج.م'
-      : ar(b.qty) + ' عبوات — ' + ar(b.price) + ' ج.م';
+      ? 'قطعة واحدة — ' + ar(b.price) + ' ج.م'
+      : ar(b.qty) + ' قطع — ' + ar(b.price) + ' ج.م';
     qtySelect.appendChild(opt);
   });
 }
