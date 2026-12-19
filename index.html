@@ -162,6 +162,11 @@ details p{margin:10px 0 0;color:var(--muted);font-size:14px}
   .section-title{font-size:22px}
 }
 
+.art-photo{width:100%;max-width:380px;border-radius:24px;overflow:hidden;box-shadow:var(--shadow);background:#fff}
+.art-photo img{width:100%;height:auto;display:block}
+.thumbs{display:flex;gap:10px;padding:12px}
+.thumbs img{width:33%;border-radius:10px;border:1px solid var(--line);object-fit:cover}
+
 </style>
 </head>
 <body>
@@ -201,13 +206,8 @@ details p{margin:10px 0 0;color:var(--muted);font-size:14px}
           <li>استبدال لو وصل فيه عيب</li>
         </ul>
       </div>
-      <div class="hero-art" aria-hidden="true">
-        <div class="art-card">
-          <svg class="art-emoji" viewBox="0 0 64 64"><circle cx="32" cy="32" r="27" fill="#2f8f5b"/><circle cx="32" cy="32" r="21" fill="#f05a5a"/><circle cx="25" cy="26" r="2.4" fill="#fff"/><circle cx="38" cy="30" r="2.4" fill="#fff"/><circle cx="30" cy="39" r="2.4" fill="#fff"/></svg>
-          <svg class="art-emoji" viewBox="0 0 64 64"><ellipse cx="32" cy="32" rx="26" ry="18" fill="#f6c445"/><path d="M10 32h44" stroke="#e5b23a" stroke-width="2"/><path d="M56 26c4-2 6-5 6-9-4 1-6 4-6 9z" fill="#2f8f5b"/></svg>
-          <svg class="art-emoji" viewBox="0 0 64 64"><g fill="#7b4bb7"><circle cx="22" cy="22" r="8"/><circle cx="38" cy="22" r="8"/><circle cx="30" cy="32" r="8"/><circle cx="22" cy="42" r="8"/><circle cx="38" cy="42" r="8"/><circle cx="30" cy="50" r="8"/></g><path d="M30 14c0-4 2-7 5-8" stroke="#2f8f5b" stroke-width="3" fill="none"/></svg>
-          <svg class="art-emoji" viewBox="0 0 64 64"><path d="M32 58c-16-6-24-18-24-32 0-6 2-12 6-16 10 2 18 8 22 16 4-8 12-14 22-16 4 4 6 10 6 16 0 14-8 26-24 32-2 1-6 1-8 0z" fill="#3aa76d"/><path d="M32 58V22" stroke="#e8f5ee" stroke-width="2.5"/></svg>
-        </div>
+      <div class="hero-art">
+        <div class="art-photo"><img src="img/hose/h2.jpg" alt="الخرطوم السحري مع مسدس الرش"></div>
       </div>
     </div>
   </section>
@@ -218,24 +218,15 @@ details p{margin:10px 0 0;color:var(--muted);font-size:14px}
       <div class="product">
         <div class="product-media">
           <div class="product-photo" id="productPhoto">
-            <svg viewBox="0 0 200 200" class="packshot" role="img" aria-label="صورة المنتج" id="packshot">
-              <rect x="30" y="34" width="140" height="140" rx="14" fill="#eaf4ee" stroke="#cfe4d8" stroke-width="2"/>
-              <rect x="30" y="34" width="140" height="26" rx="8" fill="#d8ebdf"/>
-              <path d="M46 47h108" stroke="#9fc7b0" stroke-width="3" stroke-dasharray="6 6"/>
-              <circle cx="78" cy="118" r="18" fill="#f05a5a"/>
-              <circle cx="118" cy="126" r="16" fill="#f6c445"/>
-              <circle cx="100" cy="96" r="13" fill="#7b4bb7"/>
-              <path d="M78 100c-2-8 2-14 8-16" stroke="#2f8f5b" stroke-width="4" fill="none"/>
-            </svg>
-            <span class="packshot-note" id="packNote">٢٢.٥ متر · مع مسدس رش</span>
+            <img id="prodImg" src="img/hose/h2.jpg" alt="الخرطوم السحري ٣٠ متر">
           </div>
+          <div class="thumbs"><img src="img/hose/h6.jpg" alt="مسدس الرش"><img src="img/hose/h3.jpg" alt="الخرطوم في التغليف"></div>
         </div>
         <div class="product-info">
-          <h3 id="prodTitle">الخرطوم السحري — ٢٢.٥ متر</h3>
-          <p class="product-sub" id="prodSub">بيتمدّد لوحده · مسدس رش · خفيف على اليد</p>
+          <h3 id="prodTitle">الخرطوم السحري — ٣٠ متر</h3>
+          <p class="product-sub" id="prodSub">بيتمدّد لحد ٣ أضعاف · مسدس رش بأكتر من وضع · خفيف</p>
           <p class="product-desc" id="prodDesc">
-            خرطوم مرن بيتمدّد لما المية تشتغل ويرجع لحجمه لما تقفل. بيوفر مساحة في البلكونة،
-            ومسدس الرش فيه أكتر من وضع للرش.
+            خرطوم مرن بيتضاعف حجمه لما المية تشتغل ويرجع لحجمه لما تقفل، فمش بياخد مساحة في التخزين. مزوّد بمسدس رش فيه أكتر من وضع للمية. مقاس ٣٠ متر.
           </p>
           <div class="price-row">
             <span class="price" id="prodPrice">٣٤٩ <small>ج.م</small></span>
@@ -361,10 +352,10 @@ const PRODUCTS = {
     points: ['عبوة عائلية تكفي شهور', 'مناسبة للتلاجة والفريزر والميكروويف', 'لو وصل فيه عيب بنستبدله']
   },
   hose: {
-    name: 'الخرطوم السحري — ٢٢.٥ متر',
-    sub: 'بيتمدّد لوحده · مسدس رش · خفيف على اليد',
-    desc: 'خرطوم مرن بيتمدّد لما المية تشتغل ويرجع لحجمه لما تقفل. بيوفر مساحة في البلكونة، ومسدس الرش فيه أكتر من وضع للرش.',
-    note: '٢٢.٥ متر · مع مسدس رش',
+    name: 'الخرطوم السحري — ٣٠ متر',
+    sub: 'بيتمدّد لحد ٣ أضعاف · مسدس رش بأكتر من وضع · خفيف',
+    desc: 'خرطوم مرن بيتضاعف حجمه لما المية تشتغل ويرجع لحجمه لما تقفل، فمش بياخد مساحة في التخزين. مزوّد بمسدس رش فيه أكتر من وضع للمية. مقاس ٣٠ متر.',
+    note: '٣٠ متر · مع مسدس رش',
     bundles: [ { qty: 1, price: 349 }, { qty: 2, price: 669 } ],
     points: ['بيتمدّد لحد ٣ أضعاف طوله', 'مسدس رش بأكتر من وضع', 'لو وصل فيه عيب بنستبدله']
   }
