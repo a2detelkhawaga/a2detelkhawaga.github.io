@@ -1,2 +1,4 @@
 User-agent: *
-Disallow: /
+Allow: /
+
+Sitemap: https://a2detelkhawaga.github.io/sitemap.xml
