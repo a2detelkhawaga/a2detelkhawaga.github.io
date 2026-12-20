@@ -1,0 +1,54 @@
+
+:root{--green:#0f6b4f;--green-dark:#0a4d39;--ink:#14261f;--muted:#4a5c52;--cream:#f6f7f3;--line:#e2e7df}
+*{box-sizing:border-box}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:"Noto Kufi Arabic","Segoe UI",Tahoma,sans-serif;line-height:1.75}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1080px;margin:0 auto;padding:0 18px}
+header.site{position:sticky;top:0;z-index:20;background:rgba(246,247,243,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.header-in{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:12px 0}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:19px;color:var(--green)}
+.brand .dot{width:11px;height:11px;border-radius:50%;background:var(--green);display:inline-block}
+.brand small{display:block;font-size:11.5px;font-weight:400;color:var(--muted)}
+.cta{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--green);color:#fff;border:0;border-radius:999px;padding:11px 22px;font-family:inherit;font-size:15px;font-weight:700;cursor:pointer}
+.cta:hover{background:var(--green-dark)}
+.cta.ghost{background:transparent;color:var(--green);border:1.5px solid var(--green)}
+.hero{padding:26px 0 6px;text-align:center}
+.hero h1{font-size:34px;line-height:1.35;margin:10px 0 12px;font-weight:800}
+.hero p{color:var(--muted);font-size:16.5px;margin:0 auto;max-width:620px}
+.trust{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:18px 0 8px}
+.chip{background:#eaf1ec;color:#255043;border-radius:999px;padding:7px 14px;font-size:13px}
+h2.sec{font-size:24px;margin:34px 0 16px;font-weight:800}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:.15s}
+.card:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(15,107,79,.09)}
+.card .ph{aspect-ratio:1/1;background:#fff;display:flex;align-items:center;justify-content:center;padding:10px}
+.card .ph img{max-width:100%;max-height:100%;object-fit:contain}
+.card .body{padding:14px 14px 16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card .tag{font-size:11.5px;color:var(--green);font-weight:700}
+.card h3{font-size:16.5px;margin:0;font-weight:700}
+.card .sub{font-size:13px;color:var(--muted);margin:0}
+.card .price{margin-top:auto;font-size:19px;font-weight:800;color:var(--green)}
+.card .price small{font-size:12px;color:var(--muted);font-weight:400}
+.pdp{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start;padding:22px 0 8px}
+.gal{background:#fff;border:1px solid var(--line);border-radius:20px;padding:12px}
+.gal .main{aspect-ratio:1/1;display:flex;align-items:center;justify-content:center}
+.gal .main img{max-width:100%;max-height:100%;object-fit:contain}
+.thumbs{display:flex;gap:8px;margin-top:10px;justify-content:center}
+.thumbs img{width:64px;height:64px;object-fit:contain;border:1px solid var(--line);border-radius:10px;padding:4px;background:#fff;cursor:pointer}
+.pdp h1{font-size:28px;margin:0 0 8px}
+.pdp .lead{color:var(--muted);margin:0 0 14px}
+.price-row{display:flex;align-items:baseline;gap:10px;margin:6px 0 4px}
+.price-row .p{font-size:32px;font-weight:800;color:var(--green)}
+.price-row .n{font-size:13px;color:var(--muted)}
+ul.checks{list-style:none;padding:0;margin:14px 0}
+ul.checks li{padding:6px 0;font-size:15px}
+ul.checks li::before{content:"✓";color:var(--green);font-weight:800;margin-inline-end:8px}
+.note{font-size:13px;color:var(--muted);margin-top:10px}
+.faq{margin:30px 0 10px}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 16px;margin-bottom:10px}
+.faq summary{cursor:pointer;font-weight:700}
+.faq p{margin:8px 0 0;color:var(--muted);font-size:14.5px}
+footer.site{border-top:1px solid var(--line);margin-top:36px;padding:22px 0 40px}
+.footer-in{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center;color:var(--muted);font-size:13.5px}
+.footer-in nav a{margin-inline-start:14px;color:var(--green);font-weight:700}
+@media(max-width:760px){.pdp{grid-template-columns:1fr}.hero h1{font-size:26px}h2.sec{font-size:20px}}
